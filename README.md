@@ -1,4 +1,4 @@
-Download the ai brain from here: https://drive.google.com/file/d/1M9oc6Sun7hsfL1aRAnsWwoxZ6oUKobis/view?usp=drive_link
+Download the ai brain from here: https://drive.google.com/drive/folders/1v564Shu7zsc2Cxhbvr_kT-2l8a_yFqEy?usp=sharing
 
 Download the dataset from here: https://huggingface.co/datasets/osv5m/osv5m
 
