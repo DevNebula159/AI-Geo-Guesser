@@ -1,23 +1,26 @@
-# 1. Ignore EVERYTHING in the directory by default
+#Ignore EVERYTHING in the directory by default
 /*
 
-# 2. EXCEPTION: Allow the folders you want to keep
+#EXCEPTION: Allow the folders you want to keep
 !/phase1/
 !/phase2/
 
-# 3. EXCEPTION: Allow the README file
+#EXCEPTION: Allow the README file
 !README.md
 
-# 4. EXCEPTION: Allow the .gitignore file itself (so it uploads to GitHub)
+#EXCEPTION: Allow the app file
+!app.py
+
+#EXCEPTION: Allow the .gitignore file itself (so it uploads to GitHub)
 !.gitignore
 
-# 5. HOLLOW FOLDER SETUP: Allow the checkpoints folder...
+#HOLLOW FOLDER SETUP: Allow the checkpoints folder...
 !/checkpoints/
 # ...but ignore all massive data/models inside it...
 /checkpoints/*
 # ...except for that anchor file we just made.
 !/checkpoints/.gitkeep
 
-# 6. CLEANUP: Ignore Python cache folders anywhere inside phase1 or phase2
+#CLEANUP: Ignore Python cache folders anywhere inside phase1 or phase2
 __pycache__/
 *.py[cod]
